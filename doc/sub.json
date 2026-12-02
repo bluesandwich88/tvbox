@@ -1,0 +1,20 @@
+{
+    "storeHouse": [
+        {
+            "sourceName": "匿名单仓",
+            "sourceUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/bluesandwich88/tvbox/refs/heads/master/doc/main.txt"
+        },
+        {
+            "sourceName": "无名单仓",
+            "sourceUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/tushen6/Tomorrow/master/lmw.json"
+        },
+        {
+            "sourceName": "游魂多仓",
+            "sourceUrl": "https://www.iyouhun.com/tv/dc"
+        },
+        {
+            "sourceName": "御用单仓",
+            "sourceUrl": "https://tv.1788.space/"
+        }
+    ]
+}

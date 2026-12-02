@@ -1,0 +1,100 @@
+{
+    "urls": [
+        {
+            "url": "http://www.饭太硬.net/tv",
+            "name": "饭太硬"
+        },
+        {
+            "url": "http://www.饭太硬.art/tv",
+            "name": "饭太硬（备用1）"
+        },
+        {
+            "url": "http://fty.888484.xyz/tv",
+            "name": "饭太硬（备用2）"
+        },
+        {
+            "url": "http://fty.333232.xyz/tv",
+            "name": "饭太硬（备用3）"
+        },
+        {
+            "url": "https://gh-proxy.org/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json",
+            "name": "小米"
+        },
+        {
+            "url": "https://9280.kstore.vip/newwex.json",
+            "name": "王二小"
+        },        
+        { 
+            "url": "https://9763.kstore.vip/aowu.json", 
+            "name": "嗷呜" 
+        },
+        {
+            "url": "https://play.iptv365.org/欧歌/api.json",
+            "name": "欧歌"
+        },
+        {
+            "url": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json",
+            "name": "潇洒"
+        },
+        {
+            "url": "https://gh-proxy.org/https://raw.githubusercontent.com/guot55/YGBH/main/vip2.json",
+            "name": "宝盒VIP"
+        },
+        {
+            "url": "http://xhztv.top/xhz",
+            "name": "聚玩盒子"
+        },
+        {
+            "url": "http://xhztv.top/4k.json",
+            "name": "聚玩盒子4K"
+        },
+        {
+            "url": "https://gh-proxy.org/https://raw.githubusercontent.com/supermeguo/BoxRes/main/Myuse/cat.json",
+            "name": "柠檬"
+        },
+        {
+            "url": "https://6800.kstore.vip/fish.json",
+            "name": "摸鱼儿"
+        },
+        {
+            "url": "http://hb.小虎斑.site:25252/仅供测试",
+            "name": "小虎斑"
+        },
+        {
+            "url": "https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/XC.json",
+            "name": "南风"
+        },
+        {
+            "url": "https://gh-proxy.org/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+            "name": "香雅情"
+        },
+        {
+            "url": "https://raw.liucn.cc/box/m.json",
+            "name": "刘备"
+        },
+        {
+            "url": "https://kjsc0310.github.io/tvy/jk9.json",
+            "name": "小苹果"    
+        },
+        {
+            "url": "https://gh-proxy.org/https://raw.githubusercontent.com/kunkka1986/my.img/main/frjbox.json",
+            "name": "缝纫机" 
+        },
+        {
+            "url": "https://gh-proxy.org/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+            "name": "天高流云"
+        },
+        {
+            "url": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
+            "name": "神秘大佬"
+        },
+        {
+            "url": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/api.json",
+            "name": "动漫"
+        },
+        {
+            "url": "https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer",
+            "name": "少儿频道"
+        }
+    ]
+}
